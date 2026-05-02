@@ -1,0 +1,1 @@
+SBO3L · ETHGlobal Open Agents 2026 submission · Apache-2.0 · [GitHub](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026) · [SECURITY.md](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/blob/main/SECURITY.md)
