@@ -16,7 +16,7 @@ Tagline: **Don't give your agent a wallet. Give it a mandate.**
 | Try it now (WASM in your browser) | https://sbo3l-marketing.vercel.app/proof |
 | Submission landing | https://sbo3l-marketing.vercel.app/submission |
 | Mainnet ENS apex (5 records on chain) | https://app.ens.domains/sbo3lagent.eth |
-| Sepolia OffchainResolver | https://sepolia.etherscan.io/address/0x7c6913D52DfE8f4aFc9C4931863A498A4cACA8c3 |
+| Sepolia OffchainResolver | https://sepolia.etherscan.io/address/0x87e99508C222c6E419734CACbb6781b8d282b1F6 |
 | GitHub Release v1.2.0 (Latest) | https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/releases/tag/v1.2.0 |
 | Repo | https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026 |
 

@@ -119,13 +119,13 @@ Phase 2 also defines `sbo3l:pubkey_ed25519` and `sbo3l:capabilities` for 7 recor
 
 ### CCIP-Read for sub-names
 
-Sub-names like `research-agent.sbo3lagent.eth` resolve through the OffchainResolver contract on Sepolia (`0x7c6913D52DfE8f4aFc9C4931863A498A4cACA8c3`) which signs gateway responses with a baked-in Ed25519 key. Any wallet implementing ENSIP-25 sees a signed, tamper-evident text-record response.
+Sub-names like `research-agent.sbo3lagent.eth` resolve through the OffchainResolver contract on Sepolia (`0x87e99508C222c6E419734CACbb6781b8d282b1F6`) which signs gateway responses with a baked-in Ed25519 key. Any wallet implementing ENSIP-25 sees a signed, tamper-evident text-record response.
 
-(Production note: there are two known config bugs in the live deploy — see [`docs/proof/user-acceptance-test-2026-05-02.md`](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/blob/main/docs/proof/user-acceptance-test-2026-05-02.md) for details and Daniel-side fixes pending.)
+(History: the original deploy at `0x7c6913D52DfE8f4aFc9C4931863A498A4cACA8c3` had a malformed gateway URL template — see [`docs/proof/user-acceptance-test-2026-05-02.md`](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/blob/main/docs/proof/user-acceptance-test-2026-05-02.md) for the bug and the redeploy that fixed it via PRs #383 → #390 → #396 → #410.)
 
 ## See also
 
 - [Architecture](Architecture) — the 9-crate system layout
 - [Verifiability](Verifiability) — the 6 strict checks
-- [`docs/concepts/trust-dns-essay.md`](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/blob/main/docs/concepts/trust-dns-essay.md) — long-form DNS analogy
+- [`docs/concepts/trust-dns-manifesto.md`](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/blob/main/docs/concepts/trust-dns-manifesto.md) — long-form DNS analogy
 - [`docs/spec/`](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/tree/main/docs/spec) — formal specs (APRP, capsule schema, interface contracts)

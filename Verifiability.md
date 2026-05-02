@@ -7,7 +7,7 @@ How to verify a SBO3L Passport capsule. Three paths, same crypto.
 | Want… | Use this |
 |---|---|
 | Browser drag-drop, zero install | https://sbo3l-marketing.vercel.app/proof |
-| CLI on your machine | `sbo3l passport verify --path <capsule>` (structural-only) — full crypto via WASM JS bridge in `sbo3l-core::wasm` |
+| CLI on your machine | `sbo3l passport verify --path <capsule>` — auto-runs full crypto on v2 self-contained capsules (exit 2 on tamper); v1 capsules pass structural + emit `--strict` hint |
 | Re-derive by hand from primitives | See "Manual verification" below |
 
 ## The 6 strict checks
@@ -52,7 +52,7 @@ sbo3l passport explain --path capsule.json
 sbo3l verify-audit --path audit.jsonl --strict-hash --pubkey 0x...
 ```
 
-> **Known gap:** `sbo3l passport verify` is structural-only today. It does NOT run checks 3–6 above. For full verification, use the WASM verifier (Path 1) or the underlying `sbo3l_core::passport::verify_capsule()` function in your own Rust code.
+> **Behavior (post-#374):** `sbo3l passport verify` auto-promotes to full crypto verification on **v2 self-contained capsules** — runs all 6 checks; tampered capsules exit code 2. **v1 capsules** pass checks 1+2 only (the schema doesn't carry the embedded crypto material), and the CLI emits a hint suggesting re-run with `--strict --receipt-pubkey [--audit-bundle] [--policy]` for full crypto coverage. The WASM verifier on `/proof` and the underlying `sbo3l_core::passport::verify_capsule()` function expose the same code path.
 
 ## Path 3 — Manual re-derivation (cryptography-from-first-principles)
 

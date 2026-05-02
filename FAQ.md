@@ -47,7 +47,7 @@ Phase 2 also defines `sbo3l:pubkey_ed25519` and `sbo3l:capabilities`. Phase 3 ad
 
 ### Is the OffchainResolver deployment live?
 
-Yes — `0x7c6913D52DfE8f4aFc9C4931863A498A4cACA8c3` on Sepolia, with bytecode verified. Source: [`crates/sbo3l-identity/contracts/OffchainResolver.sol`](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/tree/main/crates/sbo3l-identity/contracts).
+Yes — `0x87e99508C222c6E419734CACbb6781b8d282b1F6` on Sepolia, with bytecode verified. Source: [`crates/sbo3l-identity/contracts/OffchainResolver.sol`](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/tree/main/crates/sbo3l-identity/contracts).
 
 ## Verification
 
@@ -55,7 +55,7 @@ Yes — `0x7c6913D52DfE8f4aFc9C4931863A498A4cACA8c3` on Sepolia, with bytecode v
 
 Three paths, same crypto. See [Verifiability](Verifiability):
 1. **Browser:** drag-drop into https://sbo3l-marketing.vercel.app/proof (WASM, zero install)
-2. **CLI:** `sbo3l passport verify` (structural-only today; full crypto on the roadmap)
+2. **CLI:** `sbo3l passport verify` — auto-runs full crypto on self-contained v2 capsules (exits 2 on tamper); v1 capsules pass structural + emit a hint to re-run with `--strict` for full crypto.
 3. **Manual:** re-derive `request_hash` + `policy_hash` + signatures using only standard primitives (Ed25519, SHA-256, JCS canonicalization)
 
 ### What's the difference between v1 and v2 capsules?

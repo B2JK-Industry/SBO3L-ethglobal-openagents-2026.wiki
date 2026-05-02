@@ -155,9 +155,9 @@ Working end-to-end demos in [`examples/`](https://github.com/B2JK-Industry/SBO3L
 Verify capsules emitted in CI from any pipeline:
 
 - **GitHub Actions:** see `.github/workflows/regression-on-main.yml` — uses `sbo3l verify-audit` on the daemon's audit log post-each-test
-- **GitLab CI:** plugin shipped in [`packages/ci-gitlab/`](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/tree/main/packages/ci-gitlab)
-- **CircleCI:** orb in [`packages/ci-circleci/`](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/tree/main/packages/ci-circleci)
-- **Jenkins:** shared library in [`packages/ci-jenkins/`](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/tree/main/packages/ci-jenkins)
+- **GitLab CI:** plugin shipped in [`ci-plugins/gitlab/`](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/tree/main/ci-plugins/gitlab)
+- **CircleCI:** orb in [`ci-plugins/circleci/`](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/tree/main/ci-plugins/circleci)
+- **Jenkins:** shared library in [`ci-plugins/jenkins/`](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/tree/main/ci-plugins/jenkins)
 
 ## Rust direct
 

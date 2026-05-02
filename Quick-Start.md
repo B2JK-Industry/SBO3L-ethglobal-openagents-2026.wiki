@@ -72,7 +72,7 @@ sbo3l passport verify --path capsule.json
 sbo3l passport explain --path capsule.json
 ```
 
-> **Note:** `passport verify` is **structural-only** today — it does not run the full cryptographic check suite. For full crypto, use the WASM verifier on `/proof` or the underlying `verify_capsule` function in `sbo3l-core`. See [Verifiability](Verifiability) for details.
+> **Note:** `passport verify` auto-runs the full cryptographic check suite on self-contained v2 capsules (golden = exit 0, tampered = exit 2). v1 capsules pass structural + emit a hint suggesting `--strict --receipt-pubkey` etc. for full crypto. See [Verifiability](Verifiability) for the 6 strict checks.
 
 ## 5. Run the demo daemon (optional)
 

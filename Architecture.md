@@ -71,7 +71,7 @@ See [SDKs and Integrations](SDKs-and-Integrations) for the full list.
 
 | Contract | Address | Purpose |
 |---|---|---|
-| OffchainResolver | `0x7c6913D52DfE8f4aFc9C4931863A498A4cACA8c3` | ENSIP-25 CCIP-Read for sub-name resolution |
+| OffchainResolver | `0x87e99508C222c6E419734CACbb6781b8d282b1F6` | ENSIP-25 CCIP-Read for sub-name resolution |
 | AnchorRegistry | `0x4C302ba8349129bd5963A22e3c7a38a246E8f4Ac` | Periodic audit-chain head anchoring |
 | SBO3LSubnameAuction | `0x5dE75E64739A95701367F3Ad592e0b674b22114B` | English auction for premium subnames |
 | SBO3LReputationBond | `0x75072217B43960414047c362198A428f0E9793dA` | Bond + slashing for reputation gating |

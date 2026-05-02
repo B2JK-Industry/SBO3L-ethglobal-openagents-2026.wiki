@@ -11,7 +11,7 @@ SBO3L is a cryptographically-verifiable trust layer for autonomous AI agents. Ev
 | Marketing site | https://sbo3l-marketing.vercel.app |
 | Try it (WASM verifier in your browser) | https://sbo3l-marketing.vercel.app/proof |
 | Mainnet ENS apex | [`sbo3lagent.eth`](https://app.ens.domains/sbo3lagent.eth) (5 records on chain) |
-| Sepolia OffchainResolver | [`0x7c6913D52DfE8f4aFc9C4931863A498A4cACA8c3`](https://sepolia.etherscan.io/address/0x7c6913D52DfE8f4aFc9C4931863A498A4cACA8c3) |
+| Sepolia OffchainResolver | [`0x87e99508C222c6E419734CACbb6781b8d282b1F6`](https://sepolia.etherscan.io/address/0x87e99508C222c6E419734CACbb6781b8d282b1F6) |
 | GitHub Release (Latest) | [v1.2.0](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/releases/tag/v1.2.0) |
 | Repo | https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026 |
 
