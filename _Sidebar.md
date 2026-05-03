@@ -1,11 +1,12 @@
-### Quick links
+### 🚀 Get started
 
 - [Home](Home)
+- [**Try It Now**](Try-It-Now) ← 60-sec hands-on
 - [Quick Start](Quick-Start)
 - [For Judges](For-Judges)
 - [FAQ](FAQ)
 
-### Reference
+### 📚 Reference
 
 - [Architecture](Architecture)
 - [Concepts](Concepts)
@@ -14,8 +15,16 @@
 - [Verifiability](Verifiability)
 - [Compliance and Security](Compliance-and-Security)
 
-### Project
+### 🌐 Live surfaces
+
+- [Marketing site](https://sbo3l-marketing.vercel.app)
+- [Try in browser](https://sbo3l-marketing.vercel.app/proof)
+- [Status truth-table](https://sbo3l-marketing.vercel.app/status)
+- [Hosted docs](https://sbo3l-docs.vercel.app)
+
+### 📦 Project
 
 - [Repo](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026)
 - [Releases](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/releases)
 - [Issues](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/issues)
+- [Discussions](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/discussions)
