@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [**Try It Now**](Try-It-Now) ← 60-sec hands-on
+- [What's New](Whats-New) ← R22 wave summary
 - [Quick Start](Quick-Start)
 - [For Judges](For-Judges)
 - [FAQ](FAQ)

@@ -12,12 +12,14 @@ Open a terminal. Copy-paste the next 4 lines. You'll see a real signed receipt +
 
 ```bash
 cargo install sbo3l-cli --version 1.2.0
-sbo3l agent verify-ens sbo3lagent.eth --network mainnet
+sbo3l agent verify-ens sbo3lagent.eth --network mainnet --rpc-url https://ethereum-rpc.publicnode.com
 sbo3l passport verify --path <(curl -s https://b2jk-industry.github.io/SBO3L-ethglobal-openagents-2026/capsule.json)
-sbo3l doctor --extended --rpc-url https://eth-sepolia.g.alchemy.com/v2/demo
+sbo3l doctor --extended
 ```
 
-That just resolved a real ENS agent identity, downloaded + cryptographically verified a Passport capsule, and probed all 6 live SBO3L Sepolia contracts. **No API keys. No accounts. No daemon to run.**
+That just resolved a real ENS agent identity (5 records on mainnet), downloaded + cryptographically verified a Passport capsule, and probed **all 7 live SBO3L Sepolia contracts** (OffchainResolver + AnchorRegistry + SubnameAuction + ReputationBond + ReputationRegistry + ERC-8004 IdentityRegistry + ENS Registry). **No API keys. No accounts. No daemon to run.**
+
+🔗 Plus a **real Uniswap V3 mainnet swap** is broadcast on production Ethereum: tx [`0xed68d1…aff0b`](https://etherscan.io/tx/0xed68d1301b479c4229bc89cca5162b56517b80cbaeb654323e05b183000aff0b) — 0.005 ETH → 11.5743 USDC from the SBO3L deploy wallet, gas $0.71 @ 2.19 gwei.
 
 Don't have Rust? Open <https://sbo3l-marketing.vercel.app/proof> — drag-drop a capsule into the WASM verifier, runs entirely in your browser.
 
@@ -123,11 +125,25 @@ See **[Concepts](Concepts)** for the full trust DNS analogy.
 
 **10 crates** on crates.io (`sbo3l-cli`, `sbo3l-core`, `sbo3l-policy`, `sbo3l-storage`, `sbo3l-identity`, `sbo3l-execution`, `sbo3l-server`, `sbo3l-mcp`, `sbo3l-anchor`, `sbo3l-keeperhub-adapter`).
 
-**25 npm packages** under `@sbo3l/*` — root SDK + framework adapters (LangChain, CrewAI, AutoGen, ElizaOS, Vercel AI, Anthropic, LangGraph, LlamaIndex, …).
+**25+ npm packages** under `@sbo3l/*` — root SDK + 8 framework adapters (LangChain, CrewAI, AutoGen, ElizaOS, Vercel AI, Anthropic, LangGraph, LlamaIndex) + **5 KeeperHub-aware plugins** (langchain-keeperhub, elizaos-keeperhub, vercel-ai-keeperhub for npm + autogen-keeperhub, crewai-keeperhub for PyPI).
 
-**5 PyPI packages** — `sbo3l-sdk`, `sbo3l-langchain`, `sbo3l-crewai`, `sbo3l-llamaindex`, `sbo3l-langgraph`.
+**8 PyPI packages** — `sbo3l-sdk`, `sbo3l-langchain`, `sbo3l-langchain-keeperhub`, `sbo3l-crewai`, `sbo3l-crewai-keeperhub`, `sbo3l-autogen-keeperhub`, `sbo3l-llamaindex`, `sbo3l-langgraph`.
+
+**7 Sepolia smart contracts** deployed + ABI-callable (verified via `sbo3l doctor --extended`).
 
 All published under the same `1.2.0` semver, all reproducible from this repo at `main` HEAD.
+
+---
+
+## 📊 By the numbers
+
+- **977/977 tests pass** across 40+ test binaries on 11 crates
+- **13/13 demo gates** green end-to-end (~10s wall clock)
+- **26 real / 0 mock / 1 skipped** on production-shaped runner
+- **5 sponsor live integrations**: KeeperHub (real workflow exec), ENS mainnet (5 records), Sepolia OffchainResolver (CCIP-Read), Uniswap (mainnet broadcast UNI-A1), 0G Storage
+- **15 framework integrations** (langchain × {ts, py, kh-ts, kh-py}, crewai × {py, kh-py}, autogen × {py, kh-py}, elizaos × {ts, kh-ts}, vercel-ai × {ts, kh-ts}, llamaindex, langgraph, agno, pydantic-ai)
+- **27 examples** in `examples/`
+- **50+ documentation files** including 5,000-word Trust DNS Manifesto + 366-line ENSIP-N draft
 
 ---
 

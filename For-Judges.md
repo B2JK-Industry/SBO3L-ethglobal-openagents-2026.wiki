@@ -58,7 +58,18 @@ The `policy_hash` byte-matches `sbo3l policy current --hash`. **Mainnet truth.**
 
 https://sbo3l-marketing.vercel.app/marketplace — 5 starter policies, each with a signed manifest you can `sbo3l-marketplace adopt`.
 
-### 5. Read a per-bounty narrative (60 seconds)
+### 5. Verify the mainnet Uniswap broadcast (30 seconds)
+
+A real Uniswap V3 swap was broadcast on Ethereum mainnet from the SBO3L deploy wallet — proves the executor path end-to-end on production Ethereum:
+
+- Tx: [`0xed68d1301b479c4229bc89cca5162b56517b80cbaeb654323e05b183000aff0b`](https://etherscan.io/tx/0xed68d1301b479c4229bc89cca5162b56517b80cbaeb654323e05b183000aff0b)
+- Block: 25,013,950 · Gas: 139,971 @ 2.19 gwei (~$0.71)
+- Swap: 0.005 ETH → 11.5743 USDC via Universal Router
+- From: `0xdc7EFA6b4Bd77d1a406DE4727F0DF567e597D231` (deploy wallet)
+
+Same swap-policy guard (token allowlist + slippage cap + treasury recipient) protects this and any future agent-initiated swap.
+
+### 6. Read a per-bounty narrative (60 seconds)
 
 - **KeeperHub:** [`docs/submission/bounty-keeperhub.md`](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/blob/main/docs/submission/bounty-keeperhub.md)
 - **ENS Most Creative:** [`docs/submission/bounty-ens-most-creative.md`](https://github.com/B2JK-Industry/SBO3L-ethglobal-openagents-2026/blob/main/docs/submission/bounty-ens-most-creative.md)
